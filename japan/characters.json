@@ -3296,6 +3296,42 @@
         "club": "RemedialClass"
     },
     {
+        "id": 10154,
+        "name": "マナミ",
+        "devname": "CH0339",
+        "rarity": "SSR",
+        "role": "Tank",
+        "range": "Front",
+        "weaponType": "SMG",
+        "bulletType": "Sonic",
+        "armorType": "Special",
+        "equipment": [
+            "Shoes",
+            "Bag",
+            "Necklace"
+        ],
+        "school": "WildHunt",
+        "club": "AssemblyOfArts"
+    },
+    {
+        "id": 10155,
+        "name": "",
+        "devname": "CH0327",
+        "rarity": "SSR",
+        "role": "Dealer",
+        "range": "Middle",
+        "weaponType": "AR",
+        "bulletType": "Explosive",
+        "armorType": "Light",
+        "equipment": [
+            "Hat",
+            "Hairpin",
+            "Watch"
+        ],
+        "school": "Trinity",
+        "club": "BookClub"
+    },
+    {
         "id": 13000,
         "name": "アカネ",
         "devname": "akane",
@@ -5505,6 +5541,24 @@
         ],
         "school": "Trinity",
         "club": "RemedialClass"
+    },
+    {
+        "id": 20064,
+        "name": "ウララ",
+        "devname": "CH0340",
+        "rarity": "SSR",
+        "role": "Support",
+        "range": "Back",
+        "weaponType": "HG",
+        "bulletType": "Pierce",
+        "armorType": "Special",
+        "equipment": [
+            "Shoes",
+            "Hairpin",
+            "Necklace"
+        ],
+        "school": "WildHunt",
+        "club": "AssemblyOfArts"
     },
     {
         "id": 23000,

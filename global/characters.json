@@ -3225,6 +3225,24 @@
         "club": "DivingClub"
     },
     {
+        "id": 10151,
+        "name": "Anna",
+        "devname": "CH0320",
+        "rarity": "SSR",
+        "role": "Dealer",
+        "range": "Middle",
+        "weaponType": "HG",
+        "bulletType": "Pierce",
+        "armorType": "Light",
+        "equipment": [
+            "Hat",
+            "Hairpin",
+            "Watch"
+        ],
+        "school": "RedWinter",
+        "club": "Class183"
+    },
+    {
         "id": 13000,
         "name": "Akane",
         "devname": "akane",
@@ -5365,6 +5383,42 @@
         ],
         "school": "Gehenna",
         "club": "PandemoniumSociety"
+    },
+    {
+        "id": 20061,
+        "name": "Kasumi (Swimsuit)",
+        "devname": "CH0328",
+        "rarity": "SSR",
+        "role": "Support",
+        "range": "Back",
+        "weaponType": "HG",
+        "bulletType": "Pierce",
+        "armorType": "Special",
+        "equipment": [
+            "Gloves",
+            "Bag",
+            "Watch"
+        ],
+        "school": "Gehenna",
+        "club": "HotSpringsDepartment"
+    },
+    {
+        "id": 20062,
+        "name": "Erina",
+        "devname": "CH0321",
+        "rarity": "SSR",
+        "role": "Support",
+        "range": "Back",
+        "weaponType": "HG",
+        "bulletType": "Sonic",
+        "armorType": "Light",
+        "equipment": [
+            "Shoes",
+            "Badge",
+            "Necklace"
+        ],
+        "school": "RedWinter",
+        "club": "Class183"
     },
     {
         "id": 23000,

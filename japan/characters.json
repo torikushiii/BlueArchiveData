@@ -3332,6 +3332,24 @@
         "club": "BookClub"
     },
     {
+        "id": 10156,
+        "name": "イクミ",
+        "devname": "CH0358",
+        "rarity": "SSR",
+        "role": "Tank",
+        "range": "Front",
+        "weaponType": "SMG",
+        "bulletType": "Sonic",
+        "armorType": "Special",
+        "equipment": [
+            "Shoes",
+            "Bag",
+            "Charm"
+        ],
+        "school": "Trinity",
+        "club": "GardeningClub"
+    },
+    {
         "id": 13000,
         "name": "アカネ",
         "devname": "akane",
@@ -5559,6 +5577,24 @@
         ],
         "school": "WildHunt",
         "club": "AssemblyOfArts"
+    },
+    {
+        "id": 20065,
+        "name": "マミ",
+        "devname": "CH0359",
+        "rarity": "SSR",
+        "role": "Dealer",
+        "range": "Back",
+        "weaponType": "MG",
+        "bulletType": "Sonic",
+        "armorType": "Heavy",
+        "equipment": [
+            "Hat",
+            "Hairpin",
+            "Watch"
+        ],
+        "school": "Trinity",
+        "club": "GardeningClub"
     },
     {
         "id": 23000,
